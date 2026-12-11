@@ -1,0 +1,509 @@
+/* =========================
+   ACTIVE NAV LINK
+========================= */
+
+.app .navbar-links a.active-nav-link {
+    background: var(--accent-soft);
+    color: var(--accent);
+}
+
+
+/* =========================
+   CALENDAR LAYOUT
+========================= */
+
+.calendar-layout {
+    width: 100%;
+    max-width: 1500px;
+
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1.7fr 1fr;
+
+    gap: 16px;
+
+    align-items: start;
+}
+
+
+/* =========================
+   CALENDAR CARD
+========================= */
+
+.calendar-card {
+    padding: 20px;
+
+    border: 1px solid var(--border);
+    border-radius: 9px;
+
+    background: var(--surface);
+}
+
+.calendar-toolbar {
+    margin-bottom: 14px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.calendar-month-nav {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+}
+
+.calendar-month-nav h2 {
+    min-width: 150px;
+
+    margin: 0;
+
+    color: var(--text);
+
+    font-size: 18px;
+    font-weight: 700;
+
+    text-align: center;
+}
+
+.calendar-month-nav button {
+    width: 30px;
+    height: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid var(--border);
+    border-radius: 6px;
+
+    background: var(--surface);
+    color: var(--text-muted);
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    transition:
+            background-color 0.15s ease,
+            color 0.15s ease;
+}
+
+.calendar-month-nav button:hover {
+    background: var(--accent-soft);
+    color: var(--accent);
+}
+
+.today-button {
+    padding: 8px 13px;
+
+    border: 1px solid var(--border);
+    border-radius: 6px;
+
+    background: var(--surface-subtle);
+    color: var(--text-muted);
+
+    font-size: 12px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: background-color 0.15s ease;
+}
+
+.today-button:hover {
+    background: var(--accent-soft);
+    color: var(--accent);
+}
+
+
+/* =========================
+   LEGEND
+========================= */
+
+.calendar-legend {
+    margin-bottom: 16px;
+
+    display: flex;
+
+    gap: 18px;
+}
+
+.calendar-legend span {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 7px;
+
+    color: var(--text-muted);
+
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.legend-dot {
+    width: 9px;
+    height: 9px;
+
+    display: inline-block;
+
+    border-radius: 50%;
+}
+
+.legend-busy {
+    background: var(--danger);
+}
+
+.legend-empty {
+    background: var(--success);
+}
+
+
+/* =========================
+   WEEKDAYS
+========================= */
+
+.calendar-weekdays {
+    margin-bottom: 8px;
+
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+}
+
+.calendar-weekdays span {
+    padding: 4px 0;
+
+    color: var(--text-faint);
+
+    font-size: 11px;
+    font-weight: 700;
+
+    text-align: center;
+    text-transform: uppercase;
+}
+
+
+/* =========================
+   GRID
+========================= */
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+
+    gap: 6px;
+}
+
+.calendar-day {
+    aspect-ratio: 1 / 0.85;
+
+    padding: 8px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    border: 1px solid var(--border);
+    border-radius: 7px;
+
+    background: var(--surface);
+    color: var(--text);
+
+    font-family: inherit;
+
+    cursor: pointer;
+
+    transition:
+            border-color 0.15s ease,
+            box-shadow 0.15s ease,
+            transform 0.1s ease;
+}
+
+.calendar-day:hover {
+    transform: translateY(-1px);
+
+    box-shadow: 0 2px 6px var(--shadow);
+}
+
+.day-number {
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.day-outside {
+    background: transparent;
+    color: var(--text-faint);
+
+    opacity: 0.5;
+}
+
+.day-empty {
+    border-color: var(--success);
+    background: var(--success-soft);
+}
+
+.day-empty .day-number {
+    color: var(--success-text);
+}
+
+.day-busy {
+    border-color: var(--danger);
+    background: var(--danger-soft);
+}
+
+.day-busy .day-number {
+    color: var(--danger-text);
+}
+
+.day-count {
+    align-self: flex-end;
+
+    min-width: 18px;
+    height: 18px;
+
+    padding: 0 5px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 20px;
+
+    background: var(--danger);
+    color: #ffffff;
+
+    font-size: 10px;
+    font-weight: 800;
+}
+
+/* Hücre içindeki küçük görev etiketleri */
+
+.calendar-day {
+    min-height: 96px;
+    min-width: 0;
+
+    overflow: hidden;
+}
+
+.day-head {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.day-head .day-count {
+    align-self: auto;
+}
+
+.day-tasks {
+    width: 100%;
+    margin-top: 6px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.day-task-chip {
+    width: 100%;
+    padding: 2px 5px;
+
+    display: block;
+
+    overflow: hidden;
+
+    border-left: 3px solid var(--accent);
+    border-radius: 3px;
+
+    background: var(--surface);
+    color: var(--text);
+
+    font-size: 10.5px;
+    font-weight: 600;
+    line-height: 1.35;
+    text-align: left;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.day-task-chip.low {
+    border-left-color: var(--success);
+}
+
+.day-task-chip.medium {
+    border-left-color: var(--accent);
+}
+
+.day-task-chip.high {
+    border-left-color: #f59e0b;
+}
+
+.day-task-chip.critical {
+    border-left-color: var(--danger);
+}
+
+.day-task-chip.done {
+    color: var(--text-faint);
+
+    text-decoration: line-through;
+}
+
+.day-more {
+    padding-left: 5px;
+
+    color: var(--text-muted);
+
+    font-size: 10px;
+    font-weight: 600;
+    text-align: left;
+}
+
+.day-outside .day-task-chip {
+    background: transparent;
+}
+
+.day-today {
+    box-shadow: 0 0 0 2px var(--accent) inset;
+}
+
+.day-selected {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+
+/* =========================
+   DAY DETAIL PANEL
+========================= */
+
+.day-detail-card {
+    padding: 22px;
+
+    border: 1px solid var(--border);
+    border-radius: 9px;
+
+    background: var(--surface);
+}
+
+.day-detail-card h2 {
+    margin: 4px 0 18px;
+
+    color: var(--text);
+
+    font-size: 20px;
+}
+
+.day-task-list {
+    display: flex;
+    flex-direction: column;
+
+    gap: 10px;
+
+    margin-bottom: 18px;
+}
+
+.day-task-item {
+    padding: 13px;
+
+    border: 1px solid var(--border);
+    border-radius: 7px;
+
+    background: var(--surface-subtle);
+}
+
+.day-task-item .category-tag {
+    margin-bottom: 6px;
+}
+
+.day-task-item h3 {
+    margin: 0 0 6px;
+
+    color: var(--text);
+
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.day-task-item p {
+    margin: 0;
+
+    color: var(--text-muted);
+
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.calendar-cta-button {
+    width: 100%;
+
+    padding: 11px 15px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    border: 1px solid var(--accent);
+    border-radius: 6px;
+
+    background: var(--accent);
+    color: #ffffff;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition: background-color 0.15s ease;
+}
+
+.calendar-cta-button:hover {
+    background: var(--accent-hover);
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1100px) {
+    .calendar-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 620px) {
+    .calendar-card,
+    .day-detail-card {
+        padding: 15px;
+    }
+
+    .calendar-day {
+        padding: 6px;
+    }
+
+    .day-number {
+        font-size: 11px;
+    }
+
+    /* Dar ekranda başlıklar sığmaz; sadece sayı rozeti kalsın */
+    .calendar-day {
+        min-height: 0;
+    }
+
+    .day-tasks {
+        display: none;
+    }
+
+    .calendar-month-nav h2 {
+        min-width: auto;
+
+        font-size: 15px;
+    }
+}

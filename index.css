@@ -1,0 +1,125 @@
+:root {
+    font-family:
+            Inter,
+            -apple-system,
+            BlinkMacSystemFont,
+            "Segoe UI",
+            Arial,
+            sans-serif;
+
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+
+    /* ===== LIGHT THEME (default) ===== */
+    --bg: #f7f8fa;
+    --surface: #ffffff;
+    --surface-subtle: #f1f4f9;
+
+    --border: #dfe4ec;
+
+    --text: #172b4d;
+    --text-muted: #5f6b7a;
+    --text-faint: #99a2b1;
+
+    --accent: #2563eb;
+    --accent-hover: #1d4ed8;
+    --accent-soft: #eaf1ff;
+
+    --accent-purple: #7c3aed;
+    --purple-soft: #f2eaff;
+
+    --success: #22a06b;
+    --success-soft: #e9f9f1;
+    --success-text: #217a50;
+
+    --danger: #c93c58;
+    --danger-soft: #fff3f5;
+    --danger-text: #c12b4a;
+
+    --warning-soft: #fff4dd;
+    --warning-text: #a85b00;
+
+    --overlay: rgba(23, 43, 77, 0.35);
+    --shadow: rgba(20, 40, 80, 0.08);
+
+    color: var(--text);
+    background: var(--bg);
+
+    color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+    /* ===== DARK THEME (moderate, not pitch black) ===== */
+    --bg: #12192b;
+    --surface: #1b2438;
+    --surface-subtle: #1a2338;
+
+    --border: #2c3852;
+
+    --text: #e7ebf3;
+    --text-muted: #97a3ba;
+    --text-faint: #6d7994;
+
+    --accent: #4c8dff;
+    --accent-hover: #6ba0ff;
+    --accent-soft: rgba(76, 141, 255, 0.16);
+
+    --accent-purple: #a78bfa;
+    --purple-soft: rgba(167, 139, 250, 0.16);
+
+    --success: #34c281;
+    --success-soft: rgba(52, 194, 129, 0.14);
+    --success-text: #4fd39a;
+
+    --danger: #f0637f;
+    --danger-soft: rgba(240, 99, 127, 0.14);
+    --danger-text: #f78ba0;
+
+    --warning-soft: rgba(245, 176, 65, 0.16);
+    --warning-text: #f5b041;
+
+    --overlay: rgba(4, 8, 18, 0.6);
+    --shadow: rgba(0, 0, 0, 0.35);
+
+    color-scheme: dark;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    margin: 0;
+
+    width: 100%;
+    min-width: 320px;
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+
+    background: var(--bg);
+    color: var(--text);
+
+    transition:
+            background-color 0.2s ease,
+            color 0.2s ease;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    color: inherit;
+}

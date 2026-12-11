@@ -1,0 +1,350 @@
+.app .detail-modal {
+    max-width: 640px;
+}
+
+.detail-meta {
+    margin: -8px 0 18px;
+
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.detail-status,
+.detail-chip {
+    padding: 4px 9px;
+
+    border-radius: 5px;
+
+    background: var(--surface-subtle);
+    color: var(--text-muted);
+
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.detail-status.in_progress,
+.detail-status.in_review {
+    background: var(--accent-soft);
+    color: var(--accent);
+}
+
+.detail-status.done {
+    background: var(--success-soft);
+    color: var(--success-text);
+}
+
+.detail-facts {
+    margin: 0 0 20px;
+    padding: 12px 14px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.detail-facts dt {
+    margin-bottom: 3px;
+
+    color: var(--text-faint);
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.detail-facts dd {
+    margin: 0;
+
+    color: var(--text);
+
+    font-size: 14px;
+}
+
+.detail-section {
+    margin-bottom: 20px;
+}
+
+.app .detail-modal h3 {
+    margin: 0 0 8px;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: var(--text);
+
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.detail-section p {
+    margin: 0;
+
+    color: var(--text);
+
+    font-size: 14px;
+    line-height: 1.6;
+    white-space: pre-wrap;
+}
+
+.app .detail-muted {
+    color: var(--text-faint);
+
+    font-size: 14px;
+}
+
+.detail-count {
+    padding: 1px 7px;
+
+    border-radius: 10px;
+
+    background: var(--surface-subtle);
+    color: var(--text-muted);
+
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.detail-progress {
+    height: 6px;
+    margin-bottom: 10px;
+
+    overflow: hidden;
+
+    border-radius: 3px;
+
+    background: var(--surface-subtle);
+}
+
+.detail-progress > div {
+    height: 100%;
+
+    border-radius: 3px;
+
+    background: var(--success);
+
+    transition: width 0.25s ease;
+}
+
+.detail-checklist {
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+}
+
+.app .detail-checklist label {
+    padding: 5px 0;
+
+    flex-direction: row;
+    align-items: center;
+    gap: 9px;
+
+    font-weight: 400;
+
+    cursor: pointer;
+}
+
+.app .detail-checklist input {
+    width: 16px;
+    height: 16px;
+    padding: 0;
+}
+
+.detail-checklist li.done span {
+    color: var(--text-faint);
+
+    text-decoration: line-through;
+}
+
+.detail-tabs {
+    margin-bottom: 14px;
+
+    display: flex;
+    gap: 4px;
+
+    border-bottom: 1px solid var(--border);
+}
+
+.detail-tabs button {
+    margin-bottom: -1px;
+    padding: 9px 12px;
+
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    border: none;
+    border-bottom: 2px solid transparent;
+
+    background: none;
+    color: var(--text-muted);
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.detail-tabs button.active {
+    border-bottom-color: var(--accent);
+
+    color: var(--accent);
+}
+
+/* Yorumlar */
+
+.comment-list {
+    margin: 0 0 14px;
+    padding: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+
+    list-style: none;
+}
+
+.comment {
+    display: flex;
+    gap: 10px;
+}
+
+.comment .user-avatar {
+    flex-shrink: 0;
+}
+
+.comment-body {
+    flex: 1;
+    min-width: 0;
+}
+
+.comment-head {
+    margin-bottom: 3px;
+
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+
+    font-size: 13px;
+}
+
+.comment-head strong {
+    color: var(--text);
+}
+
+.comment-head span {
+    color: var(--text-faint);
+}
+
+.comment-body p {
+    margin: 0;
+
+    color: var(--text);
+
+    font-size: 14px;
+    line-height: 1.5;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.comment-delete {
+    margin-left: auto;
+    padding: 0;
+
+    border: none;
+    background: none;
+    color: var(--text-faint);
+
+    font-size: 12px;
+
+    cursor: pointer;
+}
+
+.comment-delete:hover {
+    color: var(--danger-text);
+}
+
+.app .comment-form {
+    margin-top: 6px;
+
+    flex-direction: row;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.app .comment-form textarea {
+    flex: 1;
+
+    resize: vertical;
+}
+
+.app .comment-form .save-button {
+    flex-shrink: 0;
+}
+
+/* Geçmiş (zaman çizelgesi) */
+
+.activity-list {
+    margin: 0;
+    padding: 0 0 0 6px;
+
+    list-style: none;
+}
+
+.activity-list li {
+    position: relative;
+
+    padding: 0 0 16px 20px;
+
+    display: flex;
+
+    border-left: 2px solid var(--border);
+}
+
+.activity-list li:last-child {
+    padding-bottom: 0;
+
+    border-left-color: transparent;
+}
+
+.activity-dot {
+    position: absolute;
+    top: 3px;
+    left: -6px;
+
+    width: 10px;
+    height: 10px;
+
+    border: 2px solid var(--surface);
+    border-radius: 50%;
+
+    background: var(--accent);
+}
+
+.activity-list p {
+    margin: 0 0 2px;
+
+    color: var(--text);
+
+    font-size: 14px;
+    line-height: 1.45;
+}
+
+.activity-list span:not(.activity-dot) {
+    color: var(--text-faint);
+
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    .detail-facts {
+        grid-template-columns: 1fr;
+    }
+}

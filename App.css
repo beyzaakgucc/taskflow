@@ -1,0 +1,637 @@
+/* =========================
+   HOME PAGE
+========================= */
+
+.home-page {
+  position: relative;
+  min-height: 100vh;
+  overflow-x: hidden;
+
+  background: var(--bg);
+  color: var(--text);
+
+  transition:
+          background-color 0.2s ease,
+          color 0.2s ease;
+}
+
+
+/* =========================
+   BACKGROUND
+========================= */
+
+/* Aurora component TSX'te duruyorsa görünmesin */
+.page-background {
+  display: none;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.home-page .navbar {
+  position: relative;
+  z-index: 5;
+
+  width: 100%;
+  max-width: 1400px;
+
+  margin: 0 auto;
+  padding: 22px 32px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: transparent;
+}
+
+.home-page .logo {
+  color: #172b4d;
+
+  font-size: 24px;
+  font-weight: 750;
+  text-decoration: none;
+
+  text-shadow: none;
+}
+
+.home-page .navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+
+/* =========================
+   LOGIN / BOARD BUTTON
+========================= */
+
+.login-glass-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 10px 16px;
+
+  border: 1px solid #dfe1e6;
+  border-radius: 6px;
+
+  background: #ffffff;
+  color: #172b4d;
+
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+
+  box-shadow: none;
+
+  transition:
+          background-color 0.15s ease,
+          border-color 0.15s ease;
+}
+
+.login-glass-button span {
+  transition: none;
+}
+
+.login-glass-button:hover {
+  background: #f1f2f4;
+  border-color: #c7cbd1;
+}
+
+.login-glass-button:hover span {
+  transform: none;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+  position: relative;
+  z-index: 1;
+
+  max-width: 1400px;
+  min-height: calc(100vh - 80px);
+
+  margin: 0 auto;
+  padding: 35px 32px 70px;
+
+  display: flex;
+  align-items: center;
+}
+
+
+/* =========================
+   HERO CONTAINER
+========================= */
+
+.hero-glass {
+  width: 100%;
+
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+
+  align-items: center;
+  gap: 70px;
+
+  padding: 50px 0;
+
+  border: none;
+  border-radius: 0;
+
+  background: transparent;
+
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+
+  box-shadow: none;
+}
+
+
+/* =========================
+   HERO CONTENT
+========================= */
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+
+  max-width: 620px;
+}
+
+.hero-content h1 {
+  max-width: 620px;
+
+  margin: 16px 0 22px;
+
+  color: #172b4d;
+
+  font-size: 56px;
+  line-height: 1.1;
+  letter-spacing: -1.8px;
+  font-weight: 750;
+}
+
+.hero-content p {
+  max-width: 570px;
+
+  margin: 0 0 30px;
+
+  color: #44546f;
+
+  font-size: 18px;
+  line-height: 1.65;
+}
+
+.hero-label {
+  display: inline-block;
+
+  padding: 0;
+
+  border: none;
+  border-radius: 0;
+
+  background: transparent;
+
+  color: #0c66e4;
+
+  font-size: 14px;
+  font-weight: 650;
+
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+
+/* =========================
+   HERO BUTTONS
+========================= */
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.primary-link,
+.secondary-link {
+  display: inline-block;
+
+  padding: 12px 19px;
+
+  border-radius: 6px;
+
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+
+  transition:
+          background-color 0.15s ease,
+          border-color 0.15s ease;
+}
+
+.primary-link {
+  background: #0c66e4;
+  color: #ffffff;
+
+  border: 1px solid #0c66e4;
+
+  box-shadow: none;
+}
+
+.primary-link:hover {
+  transform: none;
+
+  background: #0055cc;
+  border-color: #0055cc;
+
+  box-shadow: none;
+}
+
+.secondary-link {
+  border: 1px solid #dfe1e6;
+
+  background: #ffffff;
+  color: #172b4d;
+
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+.secondary-link:hover {
+  transform: none;
+
+  background: #f1f2f4;
+  border-color: #c7cbd1;
+}
+
+
+/* =========================
+   HERO BOARD
+========================= */
+
+.hero-card {
+  position: relative;
+  z-index: 2;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  gap: 14px;
+  padding: 18px;
+
+  border: 1px solid #dfe1e6;
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+
+  box-shadow: 0 4px 14px rgba(9, 30, 66, 0.07);
+
+  transition: box-shadow 0.15s ease;
+}
+
+.hero-card:hover {
+  transform: none;
+
+  box-shadow: 0 5px 16px rgba(9, 30, 66, 0.09);
+}
+
+
+/* =========================
+   DEMO COLUMNS
+========================= */
+
+.demo-column {
+  min-height: 330px;
+
+  padding: 14px;
+
+  border: none;
+  border-radius: 6px;
+
+  background: #f1f2f4;
+}
+
+.demo-column-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 14px;
+}
+
+.demo-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.demo-title h3 {
+  margin: 0;
+
+  color: #44546f;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+
+  border-radius: 50%;
+}
+
+.status-todo {
+  background: #8590a2;
+}
+
+.status-progress {
+  background: #0c66e4;
+
+  box-shadow: none;
+}
+
+.task-count {
+  min-width: 24px;
+  height: 24px;
+
+  padding: 0 7px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 4px;
+
+  background: #dcdfe4;
+
+  color: #44546f;
+
+  font-size: 11px;
+  font-weight: 600;
+}
+
+
+/* =========================
+   DEMO TASK
+========================= */
+
+.demo-task {
+  position: relative;
+
+  padding: 15px;
+
+  border: 1px solid #dfe1e6;
+  border-radius: 6px;
+
+  background: #ffffff;
+
+  box-shadow: 0 1px 2px rgba(9, 30, 66, 0.08);
+
+  transition:
+          border-color 0.15s ease,
+          box-shadow 0.15s ease;
+}
+
+.demo-task + .demo-task {
+  margin-top: 10px;
+}
+
+.demo-task:hover {
+  transform: none;
+
+  border-color: #c7cbd1;
+
+  box-shadow: 0 2px 5px rgba(9, 30, 66, 0.1);
+}
+
+.demo-task-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 12px;
+}
+
+.priority-badge {
+  display: inline-flex;
+
+  width: fit-content;
+  padding: 4px 7px;
+
+  border-radius: 4px;
+
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.priority-badge.high {
+  background: #ffebe6;
+  color: #ae2a19;
+}
+
+.priority-badge.medium {
+  background: #fff7d6;
+  color: #974f0c;
+}
+
+.task-menu {
+  color: #8590a2;
+
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.demo-task strong {
+  display: block;
+
+  margin-bottom: 7px;
+
+  color: #172b4d;
+
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.demo-task p {
+  margin: 0 0 14px;
+
+  color: #626f86;
+
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.task-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding-top: 10px;
+
+  border-top: 1px solid #eef0f3;
+
+  color: #7d899b;
+
+  font-size: 11px;
+  font-weight: 500;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+  .hero {
+    min-height: auto;
+
+    padding: 30px 32px 60px;
+  }
+
+  .hero-glass {
+    grid-template-columns: 1fr;
+    gap: 45px;
+
+    padding: 30px 0;
+  }
+
+  .hero-content h1 {
+    font-size: 44px;
+  }
+
+  .hero-card {
+    width: 100%;
+  }
+}
+
+
+@media (max-width: 600px) {
+  .home-page .navbar {
+    padding: 20px;
+  }
+
+  .hero {
+    padding: 20px 20px 50px;
+  }
+
+  .hero-glass {
+    padding: 20px 0;
+
+    gap: 36px;
+  }
+
+  .hero-content h1 {
+    font-size: 38px;
+    letter-spacing: -1px;
+  }
+
+  .hero-content p {
+    font-size: 16px;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .primary-link,
+  .secondary-link {
+    width: 100%;
+
+    text-align: center;
+  }
+
+  .hero-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* =========================
+   DARK THEME
+========================= */
+
+[data-theme="dark"] .home-page .logo,
+[data-theme="dark"] .hero-content h1,
+[data-theme="dark"] .demo-task strong {
+  color: var(--text);
+}
+
+[data-theme="dark"] .hero-content p,
+[data-theme="dark"] .demo-title h3,
+[data-theme="dark"] .demo-task p,
+[data-theme="dark"] .task-meta {
+  color: var(--text-muted);
+}
+
+[data-theme="dark"] .login-glass-button,
+[data-theme="dark"] .secondary-link {
+  border-color: var(--border);
+
+  background: var(--surface);
+  color: var(--text);
+}
+
+[data-theme="dark"] .login-glass-button:hover,
+[data-theme="dark"] .secondary-link:hover {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+
+[data-theme="dark"] .hero-card {
+  border-color: var(--border);
+
+  background: var(--surface);
+
+  box-shadow: 0 4px 20px var(--shadow);
+}
+
+[data-theme="dark"] .demo-column {
+  background: var(--surface-subtle);
+}
+
+[data-theme="dark"] .demo-task {
+  border-color: var(--border);
+
+  background: var(--surface);
+
+  box-shadow: 0 1px 3px var(--shadow);
+}
+
+[data-theme="dark"] .demo-task:hover {
+  border-color: var(--accent);
+}
+
+[data-theme="dark"] .task-count {
+  background: var(--surface-subtle);
+  color: var(--text-muted);
+}
+
+[data-theme="dark"] .priority-badge.high {
+  background: var(--danger-soft);
+  color: var(--danger-text);
+}
+
+[data-theme="dark"] .priority-badge.medium {
+  background: var(--warning-soft);
+  color: var(--warning-text);
+}
+
+[data-theme="dark"] .task-meta {
+  border-top-color: var(--border);
+}
